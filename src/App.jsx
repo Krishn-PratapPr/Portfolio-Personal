@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion, useScroll } from 'framer-motion';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -94,6 +95,9 @@ export default function App() {
 
       {/* Footer Details */}
       <Footer />
+
+      {/* Vercel Speed Insights */}
+      <SpeedInsights />
 
     </div>
   );
