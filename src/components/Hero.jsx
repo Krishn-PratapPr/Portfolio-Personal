@@ -113,7 +113,7 @@ export default function Hero() {
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1, ease: 'easeOut' }}
-          className="lg:col-span-5 flex justify-center lg:justify-end items-center"
+          className="lg:col-span-5 flex justify-center lg:justify-center items-center py-4 lg:py-0"
         >
           <div className="relative group w-64 h-64 sm:w-80 sm:h-80 md:w-96 md:h-96 animate-float">
             
@@ -131,11 +131,11 @@ export default function Hero() {
             </div>
             
             {/* Micro floating cards for accents */}
-            <div className="absolute -right-4 top-1/4 p-3 bg-zinc-900/90 border border-zinc-800/80 rounded-xl shadow-lg backdrop-blur-md hidden sm:block">
+            <div className="absolute -right-8 sm:-right-12 md:-right-14 top-12 sm:top-16 p-3 bg-zinc-900/90 border border-zinc-800/80 rounded-xl shadow-lg backdrop-blur-md hidden sm:block z-10">
               <p className="text-[10px] uppercase tracking-wider text-zinc-500 font-bold">Interests</p>
               <p className="text-xs font-semibold text-white font-sora">Cloud & Containers</p>
             </div>
-            <div className="absolute -left-6 bottom-1/4 p-3 bg-zinc-900/90 border border-zinc-800/80 rounded-xl shadow-lg backdrop-blur-md hidden sm:block">
+            <div className="absolute -left-6 sm:-left-10 md:-left-12 bottom-12 sm:bottom-16 p-3 bg-zinc-900/90 border border-zinc-800/80 rounded-xl shadow-lg backdrop-blur-md hidden sm:block z-10">
               <p className="text-[10px] uppercase tracking-wider text-zinc-500 font-bold">Primary</p>
               <p className="text-xs font-semibold text-white font-sora">Full Stack Dev</p>
             </div>
