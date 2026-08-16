@@ -6,7 +6,7 @@ export const PROJECTS_DATA = [
     description: "A cybersecurity-focused tool that analyzes email headers to extract routing information, identify sender details, detect suspicious patterns, and assist in email investigation. Demonstrates practical knowledge of email forensics and cybersecurity concepts.",
     highlight: "★ Developed during APCSIP 2026 and officially recognized through a Project Recognition Letter for its contribution to cybersecurity awareness and email forensic analysis.",
     featured: true,
-    techStack: ["HTML", "Tailwind CSS", "React", "Python", "Cybersecurity", "Email Forensics"],
+    techStack: ["HTML", "Tailwind CSS", "React", "Express", "Cybersecurity", "Email Forensics"],
     githubUrl: "https://github.com/Krishn-PratapPr/HeaderForensics",
     liveUrl: "https://headerforensics-frontened.onrender.com",
     imageUrl: "/assets/EmailHeader.png"
